@@ -1,0 +1,21 @@
+{
+  "_about": "Inputs for market_model.py, braces and aligners in Indonesia, as used in the Nov 2026 analysis. Copy this file for a new product and replace every value AND its source. A value is one number or {low, base, high}.",
+  "population": {"value": 284438600, "source": "BPS, mid-2025 projection (sum of 38 provinces)"},
+  "target_age_share": {"value": 0.5381, "source": "BPS SP2020: Gen Z 27.94% + Millennials 25.87% (about age 13-44 in 2025)"},
+  "need_share": {"value": {"low": 0.125, "base": 0.206, "high": 0.35}, "source": "IOTN DHC 4-5: Oley 2015 12.5%; Suala & Wibowo 2021 review mean 20.6%; high = assumption"},
+  "ability_to_pay_share": {"value": {"low": 0.13704, "base": 0.1713, "high": 0.22052}, "source": "BPS 2024 middle class 17.13%; low = 80% of it; high adds 10% of the aspiring middle class (49.22%) via instalments"},
+  "specialists": {"value": 1168, "source": "PDGI register, Sp.Ort, 14 Nov 2026"},
+  "cases_per_specialist": {"value": {"low": 60, "base": 100, "high": 150}, "source": "Assumption; US 2025 benchmark 295 starts per orthodontist (Orthodontic Products/Levin) as a ceiling"},
+  "general_practitioners": {"value": 51954, "source": "PDGI register, general dentists, 14 Nov 2026"},
+  "gp_share_doing_it": {"value": {"low": 0.10, "base": 0.20, "high": 0.30}, "source": "Assumption (no Indonesian data)"},
+  "cases_per_gp": {"value": {"low": 10, "base": 15, "high": 20}, "source": "Assumption (no Indonesian data)"},
+  "products": {
+    "metal": {"share": {"low": 0.80, "base": 0.72, "high": 0.62}, "price_jt": {"low": 8, "base": 12, "high": 18}, "source": "Price incl. ~20 control visits: OCBC 2024 Rp 5-12 jt install; Suara 2023 Rp 300-500 rb per visit"},
+    "self_ligating": {"share": {"low": 0.12, "base": 0.16, "high": 0.20}, "price_jt": {"low": 15, "base": 22, "high": 32}, "source": "Clinic price pages, Damon Rp 10-35 jt packages"},
+    "aligner": {"share": {"low": 0.08, "base": 0.12, "high": 0.18}, "price_jt": {"low": 15, "base": 35, "high": 60}, "source": "OCBC 2024 Rp 15-65 jt; clinic pages up to Rp 75 jt; US aligner share ~29% as upper bound"}
+  },
+  "idr_per_usd": {"value": 15864, "source": "Average 2024 rate"},
+  "treatment_years": {"value": 1.75, "source": "Typical 18-24 months of treatment"},
+  "national_grdp_pc_k": {"value": 78620, "source": "BPS 2024 national GDP per capita Rp 78.62 jt"},
+  "income_cap": {"value": 2.0, "source": "Damps mining-driven GRDP (East Kalimantan, Central Sulawesi, ...)"}
+}

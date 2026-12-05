@@ -1,0 +1,15 @@
+{
+  "_cara_pakai": "Profil brand hanya ditambahkan ke konteks planner kalau salah satu 'keywords' muncul di brief (tidak peka huruf besar/kecil). Tambah brand baru dengan menyalin satu blok. Brief tanpa brand = konteks umum. Isi alamat & kontak (WhatsApp) di salinan lokal ~/.claude/skills/planner-konten/brands.json, jangan di repo publik.",
+  "brands": [
+    {
+      "name": "Fajar Residence Pekanbaru",
+      "keywords": [
+        "fajar residence",
+        "fajaresidence",
+        "fajar res",
+        "penginapan pekanbaru"
+      ],
+      "profile": "Fajar Residence Business & Family Stay, penginapan di Pekanbaru. Produk: Single Room & Family Room, dekat pusat kota, parkir aman. CTA utama: Instagram @fajaresidence.id (bukan website). Gaya visual: font Marcellus + Fredoka, footage kamar asli."
+    }
+  ]
+}
